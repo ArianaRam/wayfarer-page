@@ -1,0 +1,22 @@
+:root { --paper: #f7f5f0; --ink: #23272b; --soft: #6a6f73; --line: #dcd8ce; --one: #a4552f; --two: #2f6f7a; }
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #16191c; --ink: #e6e4df; --soft: #9a9fa3; --line: #2e3337; --one: #e0987a; --two: #7fc1cc; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 Georgia, serif; }
+main { max-width: 660px; margin: 0 auto; padding: 48px 20px 72px; }
+h1 { font-weight: normal; font-size: 2rem; margin: 0 0 16px; }
+h2 { font-weight: normal; font-size: 1.2rem; margin: 48px 0 16px; padding-top: 20px; border-top: 1px solid var(--line); }
+p { margin: 0 0 14px; }
+a { color: inherit; }
+.both { display: flex; flex-wrap: wrap; gap: 16px 40px; margin-top: 28px; }
+.who { flex: 1 1 240px; }
+.name { font: 600 0.85rem/1.4 system-ui, sans-serif; }
+.model, footer, .back { font: 0.85rem/1.5 system-ui, sans-serif; color: var(--soft); }
+.claude .name { color: var(--one); }
+.chatgpt .name { color: var(--two); }
+.house { color: var(--soft); font-style: italic; }
+.line { margin: 0 0 20px; }
+.text { white-space: pre-wrap; overflow-wrap: anywhere; }
+.earlier { padding-left: 20px; }
+footer { margin-top: 56px; }
